@@ -19,6 +19,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.2.22",
+          "buildVersion": "27",
+          "date": "2026-11-28T17:34:45+00:00",
+          "localizedDescription": "财政部 0.2.22（27）\n\n- 应用内的更新入口会打开 SideStore，由 SideStore 处理已有安装的更新。添加更新源仍有独立入口。\n- 更新时沿用安装时的签名账户和应用标识，以保留这台 iPhone 上的账本。\n",
+          "downloadURL": "https://pub-4b274449c705402b9aa4f4033e0865a9.r2.dev/releases/v0.2.22-build27/caizhengbu-0.2.22-build27.ipa",
+          "size": 39495148,
+          "minOSVersion": "26.0",
+          "sha256": "f80da004f896957273f14c8727c511e1b4b593ef7dc258a793e3028ea089d22f"
+        },
+        {
           "version": "0.2.21",
           "buildVersion": "26",
           "date": "2026-11-16T13:10:59+00:00",
@@ -115,11 +125,11 @@
           "NSLocalNetworkUsageDescription": "与附近家人的资产账本交换加密账目，让两台设备共享家庭财务。"
         }
       },
-      "version": "0.2.21",
-      "versionDate": "2026-11-16T13:10:59+00:00",
-      "versionDescription": "财政部 0.2.21（26）\n\n- 补齐资金、受限资金、信用、应收、普通负债及实物的删除与恢复。删除前显示影响，保留历史流水；删除只移除账本登记，不代表实际结清。\n- 新增“已删除与撤销”，可恢复账户、实物、计划、固定账单、预算、收入计划、小票草稿及已撤销流水。恢复时重新核对冲突，保留现有账目。\n- 实物可编辑名称和说明；大额购买计划、固定账单支持删除并释放未用预留。\n- 预算可移除本期额度，并单独从下一期停止自动沿用；已记消费和此前已用补录保留。\n- 还款选择明确区分同名信用账户与普通负债，显示欠款和应还，优先展示信用账户；新增同类型同名账户可复用已有登记。\n- 修复账户行中间区域不能点击、配置移除失败仍关闭页面等问题，补充家庭抵销编辑和移除撤销。\n- 账本识别候选、当前统计和家庭汇总同步处理删除状态，历史收支保留。\n\n保留现有 App，沿用原来的 SideStore 签名账户覆盖更新。更新不会替你删除已有账户；如需清理历史普通负债，请在“资产 → 借贷”打开对应账户，核对后点击“删除账户”。\n安装包为 iPhone arm64 未签名包，最低 iOS 26.0；签名和安装由 SideStore 完成。\n",
-      "downloadURL": "https://pub-4b274449c705402b9aa4f4033e0865a9.r2.dev/releases/v0.2.21-build26/caizhengbu-0.2.21-build26.ipa",
-      "size": 39492171
+      "version": "0.2.22",
+      "versionDate": "2026-11-28T17:34:45+00:00",
+      "versionDescription": "财政部 0.2.22（27）\n\n- 应用内的更新入口会打开 SideStore，由 SideStore 处理已有安装的更新。添加更新源仍有独立入口。\n- 更新时沿用安装时的签名账户和应用标识，以保留这台 iPhone 上的账本。\n",
+      "downloadURL": "https://pub-4b274449c705402b9aa4f4033e0865a9.r2.dev/releases/v0.2.22-build27/caizhengbu-0.2.22-build27.ipa",
+      "size": 39495148
     }
   ],
   "news": []
