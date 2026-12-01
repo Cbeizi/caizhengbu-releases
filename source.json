@@ -19,6 +19,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.2.23",
+          "buildVersion": "28",
+          "date": "2026-12-01T09:34:38+00:00",
+          "localizedDescription": "财政部 0.2.23（28）\n\n• 支持支付宝转到银行卡的账单。根据最终到账进度读取本金、时间和转出、转入账户。核对本人账户和手续费后保存，转账本金不计入收支。\n• 支持银行快捷支付明细。小票分别显示商户、扣款金额、交易时间、支付渠道和银行卡尾号，支持抖音支付。仅按卡尾号匹配时会请你确认扣款账户。\n",
+          "downloadURL": "https://pub-4b274449c705402b9aa4f4033e0865a9.r2.dev/releases/v0.2.23-build28/caizhengbu-0.2.23-build28.ipa",
+          "size": 39503836,
+          "minOSVersion": "26.0",
+          "sha256": "fd1fd7f138de5cc8fa4d8963fcb42137dfda6535d4ce1fd3f9cd7eb9a5c9b663"
+        },
+        {
           "version": "0.2.22",
           "buildVersion": "27",
           "date": "2026-11-28T17:34:45+00:00",
@@ -125,11 +135,11 @@
           "NSLocalNetworkUsageDescription": "与附近家人的资产账本交换加密账目，让两台设备共享家庭财务。"
         }
       },
-      "version": "0.2.22",
-      "versionDate": "2026-11-28T17:34:45+00:00",
-      "versionDescription": "财政部 0.2.22（27）\n\n- 应用内的更新入口会打开 SideStore，由 SideStore 处理已有安装的更新。添加更新源仍有独立入口。\n- 更新时沿用安装时的签名账户和应用标识，以保留这台 iPhone 上的账本。\n",
-      "downloadURL": "https://pub-4b274449c705402b9aa4f4033e0865a9.r2.dev/releases/v0.2.22-build27/caizhengbu-0.2.22-build27.ipa",
-      "size": 39495148
+      "version": "0.2.23",
+      "versionDate": "2026-12-01T09:34:38+00:00",
+      "versionDescription": "财政部 0.2.23（28）\n\n• 支持支付宝转到银行卡的账单。根据最终到账进度读取本金、时间和转出、转入账户。核对本人账户和手续费后保存，转账本金不计入收支。\n• 支持银行快捷支付明细。小票分别显示商户、扣款金额、交易时间、支付渠道和银行卡尾号，支持抖音支付。仅按卡尾号匹配时会请你确认扣款账户。\n",
+      "downloadURL": "https://pub-4b274449c705402b9aa4f4033e0865a9.r2.dev/releases/v0.2.23-build28/caizhengbu-0.2.23-build28.ipa",
+      "size": 39503836
     }
   ],
   "news": []
