@@ -19,6 +19,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.2.24",
+          "buildVersion": "29",
+          "date": "2026-12-25T17:52:50+00:00",
+          "localizedDescription": "财政部 0.2.24（29）\n\n• 在「设置 → 快捷记账」与「诊断日志」顶部新增「Apple 智能本机实测」探针入口，支持只读检测国行真机上系统本机模型（FoundationModels）的可用状态与能力。\n• 支持用模拟非标准账单文字或从相册选取真实账单截图进行离线解析实测（不改动或写入账本），并支持一键复制检测报告。\n• 保留既有记账、预算、小票识别、家庭共享及全部本机数据。\n",
+          "downloadURL": "https://pub-4b274449c705402b9aa4f4033e0865a9.r2.dev/releases/v0.2.24-build29/caizhengbu-0.2.24-build29.ipa",
+          "size": 39687082,
+          "minOSVersion": "26.0",
+          "sha256": "6cd8d57dcb16194daf3ff3d9f866566ba2d9bb62bcaec841cf111f004dfe54ff"
+        },
+        {
           "version": "0.2.23",
           "buildVersion": "28",
           "date": "2026-12-01T09:34:38+00:00",
@@ -132,14 +142,14 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSLocalNetworkUsageDescription": "与附近家人的资产账本交换加密账目，让两台设备共享家庭财务。"
+          "NSLocalNetworkUsageDescription": "用于附近家庭共享，以及向你配置的 Windows 电脑同步加密的财务分析快照。"
         }
       },
-      "version": "0.2.23",
-      "versionDate": "2026-12-01T09:34:38+00:00",
-      "versionDescription": "财政部 0.2.23（28）\n\n• 支持支付宝转到银行卡的账单。根据最终到账进度读取本金、时间和转出、转入账户。核对本人账户和手续费后保存，转账本金不计入收支。\n• 支持银行快捷支付明细。小票分别显示商户、扣款金额、交易时间、支付渠道和银行卡尾号，支持抖音支付。仅按卡尾号匹配时会请你确认扣款账户。\n",
-      "downloadURL": "https://pub-4b274449c705402b9aa4f4033e0865a9.r2.dev/releases/v0.2.23-build28/caizhengbu-0.2.23-build28.ipa",
-      "size": 39503836
+      "version": "0.2.24",
+      "versionDate": "2026-12-25T17:52:50+00:00",
+      "versionDescription": "财政部 0.2.24（29）\n\n• 在「设置 → 快捷记账」与「诊断日志」顶部新增「Apple 智能本机实测」探针入口，支持只读检测国行真机上系统本机模型（FoundationModels）的可用状态与能力。\n• 支持用模拟非标准账单文字或从相册选取真实账单截图进行离线解析实测（不改动或写入账本），并支持一键复制检测报告。\n• 保留既有记账、预算、小票识别、家庭共享及全部本机数据。\n",
+      "downloadURL": "https://pub-4b274449c705402b9aa4f4033e0865a9.r2.dev/releases/v0.2.24-build29/caizhengbu-0.2.24-build29.ipa",
+      "size": 39687082
     }
   ],
   "news": []
